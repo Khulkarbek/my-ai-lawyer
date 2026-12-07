@@ -1,7 +1,7 @@
 # My AI Lawyer
 
 **AI contract review for Uzbekistan — in Telegram.**
-Try it: [t.me/myailawyerbot](https://t.me/myailawyerbot)
+Try it: [t.me/myailawyerbot](https://t.me/myailawyerbot) · Founder: [LinkedIn](https://www.linkedin.com/in/khulkarbek-abdullaev)
 
 Small businesses and individuals in Uzbekistan sign contracts every day without a lawyer, because a review is slow
 and expensive. My AI Lawyer reads a contract in minutes and explains, in plain language, what is risky and how to fix it.
@@ -49,4 +49,4 @@ My AI Lawyer gives an automated first review. It is not legal advice and does no
 
 ## Author
 
-**Xulkarbek Abdullayev** — lawyer and founder · [GitHub](https://github.com/Khulkarbek)
+**Xulkarbek Abdullayev** — lawyer and founder · [GitHub](https://github.com/Khulkarbek) · [LinkedIn](https://www.linkedin.com/in/khulkarbek-abdullaev)
